@@ -68,7 +68,7 @@ def get_users():
         # En caso de error, devolver un mensaje de error claro
         print(f"Error al obtener usuarios: {e}")
         return jsonify({'message': f'Error interno del servidor: {str(e)}'}), 500
-# ... (código existente) ...
+
 
 @user_bp.route('/update/<user_id>', methods=['PUT'])
 def update_user(user_id):
